@@ -29,6 +29,15 @@
       },
       "versions": [
         {
+          "version": "2.0.13",
+          "buildVersion": "33",
+          "date": "2026-11-28",
+          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.13`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端，带来一致的核心功能闭环与地道原生界面体验。\n\n### 本版本核心亮点\n\n- **播放器控制条更紧凑**：Android 与 Harmony 视频底栏采用图标按钮，减少遮挡并保留字幕、音轨、弹幕、比例、倍速与选集操作。\n- **助手贴边与插件形象修复**：助手弹层关闭后保持显示；默认形象贴边时更靠近屏幕边缘，插件形象资源请求沿用当前登录会话。\n- **插件与界面稳定性**：修复插件进度弹层更新、联邦资源加载与原生助手生命周期问题，并统一识别规则及词表切换按钮尺寸。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.0.13` | `MoviePilot-2.0.13-ios-unsigned",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.13/MoviePilot-2.0.13-ios-unsigned.ipa",
+          "size": 52184889,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.0.12",
           "buildVersion": "32",
           "date": "2026-11-28",
@@ -44,15 +53,6 @@
           "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.11`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端，带来一致的核心功能闭环与地道原生界面体验。\n\n### 本版本核心亮点\n\n- **三端深色视觉层次与界面细节全面打磨**：\n  - **更深邃的默认「极简石墨」画布与 iOS OLED 纯黑模式**：同步压深三端默认极简石墨深色底色（`#101218 → #0C0E14`），并在 iOS「主题与外观」新增 **OLED 纯黑模式（`#000000`）** 开关；优化实时预览卡片严格同心圆角，仅在选中「自定义」预设时展开拾色器。\n  - **影视详情页海报主色丝绒融底与内容减框**：iOS 详情页动态提取海报主色调平滑融底，强化中下部渐变遮罩确保纯白片名清晰无重影；三端详情页「剧情简介」去掉多余外框，改为直排阅读流与内联展开控制；鸿蒙详情页收敛杂色标签胶囊，采用清晰年份 · 类型 · 来源排版与柔和「已入库」徽标。\n  - **悬浮 ",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.11/MoviePilot-2.0.11-ios-unsigned.ipa",
           "size": 51892334,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.10",
-          "buildVersion": "1",
-          "date": "2026-11-27",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.10`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端，带来一致的核心功能闭环与地道原生界面体验。\n\n### 本版本核心亮点\n\n- **发现页与影视详情页支持免配置多元评分展示**：\n  - 无需额外部署或填写第三方密钥，详情页与发现流自动聚合展示 IMDb、TMDB、豆瓣、烂番茄与 Bangumi 多元评分徽标，并在关联 Emby / Plex 媒体库时自动融合媒体服务器侧评分元数据。\n- **三端播放器投屏入口与卡片列表交互优化**：\n  - iOS（系统 AirPlay 路由面板）、Android 与 HarmonyOS NEXT 播放器顶栏统一配备原生投屏图标按钮。\n  - 订阅卡片与下载任务卡片统一收敛为长按唤出删除操作，移除常驻冗余删除按钮；修正订阅页加载骨架屏占位卡片宽度与实际卡片完全对齐。\n- **iOS MPV 增强播放内核体验全面修复**：\n  - **彻底修复内嵌",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.10/MoviePilot-2.0.10-ios-unsigned.ipa",
-          "size": 51826476,
           "minOSVersion": "16.0"
         }
       ],
