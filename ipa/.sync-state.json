@@ -96,6 +96,25 @@
     "config": "d4235d4c54d5940361df8435727f9e3f0712f94b68bc8ad0ca086b13ccbea39f",
     "bundleIdentifier": "com.xitrix.iTorrent2",
     "assets": {
+      "[817536762,\"2026-12-01T13:25:01Z\",25073464,\"sha256:28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721\"]": {
+        "bundleIdentifier": "com.xitrix.iTorrent2",
+        "version": "2.3.0",
+        "buildVersion": "1",
+        "name": "iTorrent",
+        "minOSVersion": "16.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "iTorrent uses the local network to discover playback devices and cast video on your network."
+        },
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "needsEntitlementsOverride": false
+      },
       "[482285253,\"2026-07-19T09:59:39Z\",24288935,\"sha256:50457a89299bd62836ca1eb1ae0a5adbe097454c58ce67605bbe6710c37193d7\"]": {
         "bundleIdentifier": "com.xitrix.iTorrent2",
         "version": "2.2.0",
@@ -118,23 +137,6 @@
       "[330160586,\"2025-12-18T09:43:35Z\",8362011,\"sha256:8194f03444534d41eeac799f09bb7b7a73877606ba1573999f0c28987a379c1a\"]": {
         "bundleIdentifier": "com.xitrix.iTorrent2",
         "version": "2.1.1",
-        "buildVersion": "1",
-        "name": "iTorrent",
-        "minOSVersion": "16.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {},
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "get-task-allow"
-        ],
-        "needsEntitlementsOverride": false
-      },
-      "[308527765,\"2025-10-25T08:40:15Z\",7092275,\"sha256:801195733584a7a468c5e2f08d28f6f267b3db956f6430e6420f4c21364dd6a7\"]": {
-        "bundleIdentifier": "com.xitrix.iTorrent2",
-        "version": "2.1.0",
         "buildVersion": "1",
         "name": "iTorrent",
         "minOSVersion": "16.0",

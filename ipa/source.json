@@ -137,6 +137,15 @@
       },
       "versions": [
         {
+          "version": "2.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-01",
+          "localizedDescription": "## What’s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved ",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.2.0",
           "buildVersion": "1",
           "date": "2026-07-19",
@@ -152,15 +161,6 @@
           "localizedDescription": "## What’s new\r\n* Import/Export of RSS channels\r\n\r\n## Improvements\r\n* Files thumbnails now looks properly\r\n* Minor UI changes\r\n\r\n## Fixes\r\n* HTTPS trackers now works!\r\n* App crash on launch fixed\r\n* RSS magnet links now works\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.0-1...v2.1.1-1",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.1-1/iTorrent.ipa",
           "size": 8362011,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.0",
-          "buildVersion": "1",
-          "date": "2025-10-25",
-          "localizedDescription": "## What’s new\r\n* iOS 26 Support, iTorrent fully adopted new Liquid Glass design\r\n* LibTorrent updated to version 2.0.11\r\n* On first launch, app will ask if you'd like to use Cellular connection, instead of disabling it by default\r\n* Added German localization by @soebbing in https://github.com/XITRIX/iTorrent/pull/369\r\n* Added Italian localization by @fraucs in https://github.com/XITRIX/iTorrent/pull/385\r\n* Added Polish localization by @yaptx in https://github.com/XITRIX/iTorrent/pull/391\r\n* Adde",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.0-1/iTorrent.ipa",
-          "size": 7092275,
           "minOSVersion": "16.0"
         }
       ]
