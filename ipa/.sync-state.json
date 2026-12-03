@@ -3,6 +3,32 @@
     "config": "251e189a67944fc3af148c3a5b02490a8c4778eec5027749a73d29982d0c91c3",
     "bundleIdentifier": "com.moviepilot.app",
     "assets": {
+      "[825056640,\"2026-12-03T02:02:19Z\",53444096,\"sha256:2551f03ba2b57650b6d103664a8091600b7c81594e2b7de83166b29a53e74b37\"]": {
+        "bundleIdentifier": "com.moviepilot.app",
+        "version": "2.1.0",
+        "buildVersion": "46",
+        "name": "MoviePilot",
+        "minOSVersion": "16.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "在 MoviePilot 网页、扫码与插件中使用相机拍照或识别二维码。",
+          "NSFaceIDUsageDescription": "用于验证你的身份以授权敏感操作或插件安全能力。",
+          "NSLocalNetworkUsageDescription": "连接你在局域网中配置的 MoviePilot 服务。",
+          "NSMicrophoneUsageDescription": "在智能助手与插件中录制语音消息或音频时使用麦克风。",
+          "NSPhotoLibraryAddUsageDescription": "将你选择保存的智能助手或插件图片存入照片图库。",
+          "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
+        },
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.security.application-groups"
+        ],
+        "needsEntitlementsOverride": false
+      },
       "[816117841,\"2026-12-01T06:34:50Z\",52383706,\"sha256:ab85b2a18d815daa8ce13ab697b9d9f8101ca01fb782a9f5bdb388010918e372\"]": {
         "bundleIdentifier": "com.moviepilot.app",
         "version": "2.0.18",
@@ -49,30 +75,6 @@
         "entitlements": [
           "aps-environment",
           "com.apple.developer.associated-domains",
-          "com.apple.security.application-groups"
-        ],
-        "needsEntitlementsOverride": false
-      },
-      "[808769008,\"2026-11-29T15:01:49Z\",52233186,\"sha256:b14df52f0142b2cfab5416fc9ae6a664bd6be098cb25c2ef3daf70777b691850\"]": {
-        "bundleIdentifier": "com.moviepilot.app",
-        "version": "2.0.16",
-        "buildVersion": "36",
-        "name": "MoviePilot",
-        "minOSVersion": "16.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "在 MoviePilot 网页、扫码与插件中使用相机拍照或识别二维码。",
-          "NSFaceIDUsageDescription": "用于验证你的身份以授权敏感操作或插件安全能力。",
-          "NSLocalNetworkUsageDescription": "连接你在局域网中配置的 MoviePilot 服务。",
-          "NSMicrophoneUsageDescription": "在智能助手与插件中录制语音消息或音频时使用麦克风。",
-          "NSPhotoLibraryAddUsageDescription": "将你选择保存的智能助手或插件图片存入照片图库。",
-          "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
-        },
-        "entitlements": [
-          "aps-environment",
           "com.apple.security.application-groups"
         ],
         "needsEntitlementsOverride": false

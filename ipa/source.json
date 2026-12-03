@@ -17,6 +17,7 @@
         "entitlements": [
           "aps-environment",
           "com.apple.developer.associated-domains",
+          "com.apple.developer.usernotifications.communication",
           "com.apple.security.application-groups"
         ],
         "privacy": {
@@ -29,6 +30,15 @@
         }
       },
       "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "46",
+          "date": "2026-12-02",
+          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.0`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **播放体验全面升级**：章节列表支持 16:9 缩略图，Android 采用右侧章节抽屉，iOS 修复部分设备起播卡住与音频会话激活问题，三端补齐海报缩放与发现页视觉转场。\n- **多实例文件与整理流程**：文件浏览、媒体识别与整理支持实例级身份隔离，避免跨服务器误操作；管理员可在设置中查看服务器更新状态。\n- **插件与通知能力增强**：插件市场增加多维筛选，Android 支持通知驱动的按需刷新，iOS 通知扩展可展示海报、站点和插件图标。\n- **订阅工作台优化**：订阅编辑固定顶栏并独立滚动，搜索与筛选栏按需展开，取消操作移至表单底部独立展示；订阅文件详情支持跳转影片详情页。\n- **跨端认证与系统兼容性修复**：继续保留三端原生通行密钥、中文路径/IPv6/反代子路径规范化，以及 Har",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
+          "size": 53444096,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.0.18",
           "buildVersion": "45",
@@ -45,15 +55,6 @@
           "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.17`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **登录入口更清楚**：通行密钥与 Cloudflare Access 使用主登录按钮下方的小尺寸图标按钮，按可用数量自动等宽排列；连接页继续保留网关授权入口。\n- **插件卡片与「更多」工作台重构**：三端插件图标配色、通透纯平面深色卡片、诊断日志与网络测试全面对齐；三端「更多」页升级为非对称 Bento 拼图与 3×2 系统工具图标坞，与「我的」实时仪表盘职责解耦；优化 Android / 鸿蒙底部导航栏质感；重写 iOS 浮动智能助手交互层，修复拖拽后无法触摸及左侧贴边缩进对称性。\n- **三端播放器界面与交互优化（#117）**：右下角调整为字幕、音轨、转向，倍速移入更多，画面比例移至右上角并根据当前模式动态切换图标；竖屏顶栏辅助图标自动收起至更多菜单；选择面板改为右侧小巧滑出抽屉；中央左",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.17/MoviePilot-2.0.17-ios-unsigned.ipa",
           "size": 52365827,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.16",
-          "buildVersion": "36",
-          "date": "2026-11-29",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.16`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **媒体库显示真实未看集数**：三端剧集与季海报按当前绑定账号显示已入库单集的真实未看数量，与最新入库一致；正数优先于已观看勾选，未知状态不推断为看完。\n- **单集支持手动标记观看状态**：媒体库单集可标记或取消已播放；已播放条目的剧照右下角显示绿色勾选，操作成功后刷新相关页面。\n- **继续观看直接续播**：从继续观看入口播放时默认恢复历史进度，无需再选择；起播前完成定位，修复先播放片头再跳转的问题。\n- **播放器快捷切换上下集**：有多集播放队列时，中央前进／后退 10 秒按钮改为上一集／下一集，队列边界自动禁用。\n- **播放器稳定性与详情体验**：修复 AVPlayer／MPV 起播自动回退、横屏退出方向恢复和加载阶段控件闪现；统一三端媒体库详情页剧情简介与加载占位样式，并修复 iOS",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.16/MoviePilot-2.0.16-ios-unsigned.ipa",
-          "size": 52233186,
           "minOSVersion": "16.0"
         }
       ],
